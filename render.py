@@ -154,10 +154,10 @@ PANELS = [
      "body": ("President attends phase-5 fab groundbreaking in Phoenix; "
               "TSMC pledged $265bn in US; ~3,500 jobs, 10,000+ projected."),
      "source": "AP", "status": "CONFIRMED", "scene": "construction"},
-    {"n": 3, "title": "Bolton faces sentencing",
-     "body": ("Ex-NSA chief sentenced in Greenbelt, Maryland over classified "
-              "info; prosecutors seek 5 years + $2.25m fine. He pleaded "
-              "guilty in June to one count."),
+    {"n": 3, "title": "Bolton sentenced to 6 months",
+     "body": ("Ex-NSA chief sentenced to 6 months in Greenbelt over "
+              "classified info; prosecutors sought 5 years + $2.25m fine. "
+              "Guilty plea in June, one count."),
      "source": "AP / CNN", "status": "CONFIRMED", "scene": "courthouse"},
     {"n": 4, "title": "Yoon sentence cut to 23 years",
      "body": ("Appeals court cuts ex-president Yoon Suk Yeol’s term to 23 "
@@ -192,8 +192,8 @@ PANELS = [
               "redevelopment, one of Asia’s largest slums in Mumbai."),
      "source": "Reuters", "status": "OFFICIAL", "scene": "supremecourt"},
     {"n": 11, "title": "EU hits China tyres, paper",
-     "body": ("EU imposes anti-subsidy duties of 23.89–24.01% on Chinese "
-              "tyres and paper."),
+     "body": ("EU imposes anti-subsidy duties on Chinese tyres "
+              "(23.89–24.01%) and thermal paper (28.8–70.5%)."),
      "source": "European Commission", "status": "OFFICIAL", "scene": "port"},
     {"n": 12, "title": "Woolworths misled shoppers",
      "body": ("Australian court finds Woolworths misled customers with "
